@@ -1388,7 +1388,7 @@ function BookingPage() {
     },
     {
       key: "bundle6",
-      calendlyUrl: lang === "es" ? "https://calendly.com/nutritionbyiballa/bono-de-6-consultas" : "https://calendly.com/iballa-mtzyanes/bundle-of-6-consultations"
+      calendlyUrl: lang === "es" ? "https://calendly.com/nutritionbyiballa/bono-de-6-consultas" : "https://calendly.com/nutritionbyiballa/bundle-of-6-consultations"
     }
   ];
   const freeCall = types[0];
