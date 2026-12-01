@@ -86,7 +86,7 @@
     "policy": [
       "Cancelaciones y cambios de cita: Las citas pueden cancelarse o reprogramarse sin coste con al menos 24 horas de antelación. Las cancelaciones realizadas dentro de las 24 horas previas, y las citas no atendidas, pueden cobrarse en su totalidad o contarse como una cita utilizada. Esto nos ayuda a mantener disponibilidad para otros clientes.",
       "Retrasos: Si llegas con más de 10 minutos de retraso, es posible que tengamos que marcar la cita como no asistida y reprogramarla. Esto garantiza que tengamos tiempo suficiente juntas para darte la atención y el apoyo que mereces.",
-      "Bonos: Las consultas compradas como bono deben utilizarse en los siguientes plazos: bono de 4 consultas dentro de los 6 meses desde la fecha de la consulta inicial; bono de 6 consultas dentro de los 12 meses desde la fecha de la consulta inicial.",
+      "Bonos: El bono de 4 consultas debe utilizarse dentro de los 6 meses desde la fecha de la consulta inicial.",
       "Los importes no son reembolsables una vez realizada la primera consulta. Después de asistir a la primera sesión, no se realizará ningún reembolso por consultas no utilizadas restantes en el bono."
     ],
     "types": {
@@ -100,11 +100,13 @@
       },
       "initial": {
         "title": "Consulta Inicial",
-        "description": "En tu primera cita, revisaremos tu historial de salud, los medicamentos que tomas, resultados de análisis previos y tus hábitos alimenticios. Esto me ayudará a conocer tu situación de manera integral y a crear un plan de nutrición hecho a medida para tus necesidades y objetivos."
+        "description": "En tu primera cita, revisaremos tu historial de salud, los medicamentos que tomas, resultados de análisis previos y tus hábitos alimenticios. Esto me ayudará a conocer tu situación de manera integral y a crear un plan de nutrición hecho a medida para tus necesidades y objetivos.",
+        "price": "€120"
       },
       "review": {
         "title": "Cita de Revisión",
-        "description": "En las citas de seguimiento, evaluaremos tu progreso y buscaremos soluciones a cualquier dificultad que surja en el camino."
+        "description": "En las citas de seguimiento, evaluaremos tu progreso y buscaremos soluciones a cualquier dificultad que surja en el camino.",
+        "price": "€70"
       }
     },
     "packages": {
@@ -117,26 +119,27 @@
         "bundle4": {
           "title": "Bono de 4 consultas",
           "description": "Una forma con descuento de reservar varias consultas y mantener apoyo constante.",
-          "price": "€280",
+          "price": "€300",
           "individualCost": "€330",
-          "saving": "€50",
+          "saving": "€30",
           "includes": [
             "1 consulta inicial",
             "3 citas de revisión"
           ]
         },
-        "bundle6": {
-          "title": "Bono de 6 consultas",
-          "description": "Una opción con descuento para recibir apoyo nutricional continuado en varias citas.",
-          "price": "€400",
-          "individualCost": "€470",
-          "saving": "€70",
+        "initialReview": {
+          "title": "Consulta inicial + una revisión",
+          "description": "Empieza con una consulta inicial y una cita de seguimiento a un precio reducido.",
+          "price": "€175",
+          "individualCost": "€190",
+          "saving": "€15",
           "includes": [
             "1 consulta inicial",
-            "5 citas de revisión"
+            "1 cita de revisión"
           ]
         }
-      }
+      },
+      "bookingPending": "La reserva de este bono estará disponible próximamente."
     },
     "individualHeading": "Consultas individuales",
     "existingClients": "Para clientes existentes",

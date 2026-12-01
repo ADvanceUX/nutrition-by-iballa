@@ -87,7 +87,7 @@
     "policy": [
       "Cancellations and rescheduling: Appointments can be cancelled or rescheduled free of charge with at least 24 hours' notice. Cancellations made within 24 hours of the appointment time, and missed appointments, may be charged in full or counted as a used appointment. This helps us keep availability open for other clients.",
       "Late arrivals: If you are running more than 10 minutes late, we may need to mark the appointment as a no-show and reschedule. This ensures we have enough time together to give you the full attention and support you deserve.",
-      "Bundles: Consultations purchased as a bundle must be used within the following timeframes: Bundle of 4 consultations within 6 months of the date of the initial appointment; Bundle of 6 consultations within 12 months of the date of the initial appointment.",
+      "Bundles: The bundle of 4 consultations must be used within 6 months of the date of the initial appointment.",
       "Fees are non-refundable once the first consultation has taken place. After you have attended your first session, no refund will be given for any unused consultations remaining in the bundle."
     ],
     "types": {
@@ -101,11 +101,13 @@
       },
       "initial": {
         "title": "Initial Consultation",
-        "description": "In your first appointment, we’ll review your health history, current medications, previous test results, and eating habits. This will help me understand your situation in a comprehensive way and create a nutrition plan tailored to your needs and goals."
+        "description": "In your first appointment, we’ll review your health history, current medications, previous test results, and eating habits. This will help me understand your situation in a comprehensive way and create a nutrition plan tailored to your needs and goals.",
+        "price": "€120"
       },
       "review": {
         "title": "Review Appointment",
-        "description": "In the follow-up appointments, we’ll assess your progress and look for solutions to any challenges that may arise along the way."
+        "description": "In the follow-up appointments, we’ll assess your progress and look for solutions to any challenges that may arise along the way.",
+        "price": "€70"
       }
     },
     "packages": {
@@ -118,26 +120,27 @@
         "bundle4": {
           "title": "Bundle of 4 Consultations",
           "description": "A discounted way to book multiple consultations and keep consistent support in place.",
-          "price": "€280",
+          "price": "€300",
           "individualCost": "€330",
-          "saving": "€50",
+          "saving": "€30",
           "includes": [
             "1 initial consultation",
             "3 review appointments"
           ]
         },
-        "bundle6": {
-          "title": "Bundle of 6 Consultations",
-          "description": "A discounted option for ongoing nutrition support across several appointments.",
-          "price": "€400",
-          "individualCost": "€470",
-          "saving": "€70",
+        "initialReview": {
+          "title": "Initial Consultation + One Review",
+          "description": "Start with an initial consultation and one follow-up appointment at a discounted price.",
+          "price": "€175",
+          "individualCost": "€190",
+          "saving": "€15",
           "includes": [
             "1 initial consultation",
-            "5 review appointments"
+            "1 review appointment"
           ]
         }
-      }
+      },
+      "bookingPending": "Booking for this package will be available soon."
     },
     "individualHeading": "Individual consultations",
     "existingClients": "For existing clients",

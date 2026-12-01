@@ -1387,8 +1387,8 @@ function BookingPage() {
       calendlyUrl: lang === "es" ? "https://calendly.com/iballa-mtzyanes/bono-de-4-consultas" : "https://calendly.com/iballa-mtzyanes/bundle-of-4-consultations"
     },
     {
-      key: "bundle6",
-      calendlyUrl: lang === "es" ? "https://calendly.com/iballa-mtzyanes/bono-de-6-consultas" : "https://calendly.com/iballa-mtzyanes/bundle-of-6-consultations"
+      key: "initialReview",
+      calendlyUrl: null
     }
   ];
   const freeCall = types[0];
@@ -1467,6 +1467,7 @@ function BookingPage() {
                       </span>
                       <div className="min-w-0">
                         <h3 className="text-xl font-semibold text-[#294b43]">{t(`appointments.types.${service.key}.title`)}</h3>
+                        <p className="mt-2 text-3xl font-semibold text-[#294b43]">{t(`appointments.types.${service.key}.price`)}</p>
                         <div className="mt-3 flex flex-wrap items-center gap-2">
                           <p className="inline-flex rounded-full bg-[#d9f4cd] px-4 py-2 text-sm font-semibold text-[#294b43]">
                             {service.duration}
@@ -1533,15 +1534,19 @@ function BookingPage() {
                         {t("appointments.packages.save")} {copy.saving}
                       </p>
                     </div>
-                    <a
-                      href={pack.calendlyUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      onClick={() => trackEvent("appointment_package_selected", { language: lang, packageType: pack.key, location: "booking_page" })}
-                      className="mt-auto inline-flex min-h-11 items-center justify-center rounded-full bg-[#5ca88d] px-5 py-2 text-sm font-semibold text-white transition hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#5ca88d] focus-visible:ring-offset-2"
-                    >
-                      {t("appointments.packages.cta")}
-                    </a>
+                    {pack.calendlyUrl ? (
+                      <a
+                        href={pack.calendlyUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        onClick={() => trackEvent("appointment_package_selected", { language: lang, packageType: pack.key, location: "booking_page" })}
+                        className="mt-auto inline-flex min-h-11 items-center justify-center rounded-full bg-[#5ca88d] px-5 py-2 text-sm font-semibold text-white transition hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#5ca88d] focus-visible:ring-offset-2"
+                      >
+                        {t("appointments.packages.cta")}
+                      </a>
+                    ) : (
+                      <p className="mt-5 text-sm text-gray-700">{t("appointments.packages.bookingPending")}</p>
+                    )}
                   </article>
                 );
               })}
