@@ -130,9 +130,9 @@
         "initialReview": {
           "title": "Consulta inicial + una revisión",
           "description": "Empieza con una consulta inicial y una cita de seguimiento a un precio reducido.",
-          "price": "€175",
+          "price": "€180",
           "individualCost": "€190",
-          "saving": "€15",
+          "saving": "€10",
           "includes": [
             "1 consulta inicial",
             "1 cita de revisión"

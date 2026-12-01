@@ -131,9 +131,9 @@
         "initialReview": {
           "title": "Initial Consultation + One Review",
           "description": "Start with an initial consultation and one follow-up appointment at a discounted price.",
-          "price": "€175",
+          "price": "€180",
           "individualCost": "€190",
-          "saving": "€15",
+          "saving": "€10",
           "includes": [
             "1 initial consultation",
             "1 review appointment"
