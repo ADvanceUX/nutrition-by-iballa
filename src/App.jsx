@@ -162,8 +162,8 @@ function trackEvent(name, properties = {}) {
 }
 
 const calendlyUrls = {
-  enFreeCall: process.env.REACT_APP_CALENDLY_EN_FREE_CALL_URL || "https://calendly.com/iballa-mtzyanes/free-15-min-call",
-  esFreeCall: process.env.REACT_APP_CALENDLY_ES_FREE_CALL_URL || "https://calendly.com/iballa-mtzyanes/llamada-introductoria-gratuita-de-15-minutos"
+  enFreeCall: "https://calendly.com/nutritionbyiballa/free-15-min-call",
+  esFreeCall: "https://calendly.com/nutritionbyiballa/llamada-introductoria-gratuita-de-15-minutos"
 };
 
 function NewsletterConsentChoice({ value, onChange, copy, name }) {
@@ -1371,20 +1371,20 @@ function BookingPage() {
     {
       key: "initial",
       icon: Calendar,
-      calendlyUrl: lang === "es" ? "https://calendly.com/iballa-mtzyanes/consulta-inicial" : "https://calendly.com/iballa-mtzyanes/initial-consultation",
+      calendlyUrl: lang === "es" ? "https://calendly.com/nutritionbyiballa/consulta-inicial" : "https://calendly.com/nutritionbyiballa/initial-consultation",
       duration: lang === "es" ? "55 minutos" : "55 minutes"
     },
     {
       key: "review",
       icon: RotateCcw,
-      calendlyUrl: lang === "es" ? "https://calendly.com/iballa-mtzyanes/consulta-seguimiento" : "https://calendly.com/iballa-mtzyanes/review-consultation",
+      calendlyUrl: lang === "es" ? "https://calendly.com/nutritionbyiballa/consulta-seguimiento" : "https://calendly.com/nutritionbyiballa/review-consultation",
       duration: lang === "es" ? "30 minutos" : "30 minutes"
     }
   ];
   const packages = [
     {
       key: "bundle4",
-      calendlyUrl: lang === "es" ? "https://calendly.com/iballa-mtzyanes/bono-de-4-consultas" : "https://calendly.com/iballa-mtzyanes/bundle-of-4-consultations"
+      calendlyUrl: lang === "es" ? "https://calendly.com/nutritionbyiballa/bono-de-4-consultas" : "https://calendly.com/nutritionbyiballa/bundle-of-4-consultations"
     },
     {
       key: "initialReview",
@@ -2412,7 +2412,7 @@ export default function NutritionByIballa() {
 
     if (window.Calendly && widgetContainer && !alreadyLoaded) {
       window.Calendly.initInlineWidget({
-        url: "https://calendly.com/iballa-mtzyanes",
+        url: "https://calendly.com/nutritionbyiballa",
         parentElement: widgetContainer,
         prefill: {},
         utm: {}
