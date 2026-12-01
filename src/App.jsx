@@ -1388,7 +1388,7 @@ function BookingPage() {
     },
     {
       key: "initialReview",
-      calendlyUrl: null
+      calendlyUrl: lang === "es" ? "https://calendly.com/nutritionbyiballa/bono-de-consulta-inicial-consulta-de-seguimiento" : "https://calendly.com/nutritionbyiballa/bundle-of-2-initial-check-in"
     }
   ];
   const freeCall = types[0];
